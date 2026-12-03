@@ -22,14 +22,14 @@
    "stock": true
   },
   "13V6qSg3U1nVyDPmhxVY": {
-   "cantidad": null,
+   "cantidad": 3,
    "category": "cmu236iia",
    "code": "FS-030",
    "creado": "2026-11-26T12:07:45.578845Z",
    "name": "Aros Botón Copo de Nieve",
    "offer": 0,
-   "price": 0,
-   "stock": false
+   "price": 3990,
+   "stock": true
   },
   "1HmAJDgoYN9qJ5ZsRVTN": {
    "cantidad": null,
@@ -202,7 +202,7 @@
    "stock": true
   },
   "9MJUcBlNak0jznEZYG0i": {
-   "cantidad": null,
+   "cantidad": 3,
    "category": "cmu236iia",
    "code": "FS-031",
    "creado": "2026-11-26T12:07:47.623145Z",
@@ -252,14 +252,14 @@
    "stock": true
   },
   "A8SPOV5LN8ihTHkgC8jg": {
-   "cantidad": null,
+   "cantidad": 3,
    "category": "cmu236iia",
    "code": "FS-020",
    "creado": "2026-11-26T12:07:26.577990Z",
-   "name": "Aros Reno Nariz Roja",
+   "name": "Aros Reno",
    "offer": 0,
-   "price": 0,
-   "stock": false
+   "price": 5990,
+   "stock": true
   },
   "AKRztH0tfGMDCLcNRhk4": {
    "cantidad": 3,
@@ -372,14 +372,14 @@
    "stock": false
   },
   "F82ukmDIG7wBot2dq43J": {
-   "cantidad": null,
+   "cantidad": 3,
    "category": "cmu236iia",
    "code": "FS-022",
    "creado": "2026-11-26T12:07:30.307293Z",
    "name": "Aros Reno Flor Roja",
    "offer": 0,
-   "price": 0,
-   "stock": false
+   "price": 6990,
+   "stock": true
   },
   "FEwWzsZjYKtjECJ9X9Tz": {
    "cantidad": null,
@@ -492,14 +492,14 @@
    "stock": true
   },
   "L5Uu7BfeWrgpE7K8KDKv": {
-   "cantidad": null,
+   "cantidad": 3,
    "category": "cmu236iia",
    "code": "FS-024",
    "creado": "2026-11-26T12:07:34.061281Z",
-   "name": "Aros Árbol Verde Estrella Plateada",
+   "name": "Aros Árbol de Navidad Estrella",
    "offer": 0,
-   "price": 0,
-   "stock": false
+   "price": 4990,
+   "stock": true
   },
   "M9ghC93SkxKyGP1Q5xph": {
    "cantidad": null,
@@ -532,14 +532,14 @@
    "stock": true
   },
   "O0jSvwes5ygjFFdIOP2q": {
-   "cantidad": null,
+   "cantidad": 3,
    "category": "cmu236iia",
    "code": "FS-023",
    "creado": "2026-11-26T12:07:32.275151Z",
-   "name": "Aros Árbol de Navidad Moño Dorado",
+   "name": "Aros Árbol de Navidad",
    "offer": 0,
-   "price": 0,
-   "stock": false
+   "price": 4990,
+   "stock": true
   },
   "O9EQrl9AAZruXxZIFAoX": {
    "cantidad": 3,
@@ -552,24 +552,24 @@
    "stock": true
   },
   "Oax0eN8Qdd0W4J6vhddz": {
-   "cantidad": null,
+   "cantidad": 3,
    "category": "cmu236iia",
    "code": "FS-027",
    "creado": "2026-11-26T12:07:40.027664Z",
    "name": "Aros Corona Navideña",
    "offer": 0,
-   "price": 0,
-   "stock": false
+   "price": 5990,
+   "stock": true
   },
   "OimCNM4l8aaGlee42bhQ": {
-   "cantidad": null,
+   "cantidad": 3,
    "category": "cmu236iia",
    "code": "FS-025",
    "creado": "2026-11-26T12:07:35.923658Z",
-   "name": "Aros Árbol Blanco Plateado",
+   "name": "Aros Árbol de Navidad Nieve",
    "offer": 0,
-   "price": 0,
-   "stock": false
+   "price": 4990,
+   "stock": true
   },
   "P7rbmm9E7hvpGmHUZYyh": {
    "cantidad": null,
@@ -612,14 +612,14 @@
    "stock": true
   },
   "Q8FLsuh7dgLKRNKrKgCN": {
-   "cantidad": null,
+   "cantidad": 3,
    "category": "cmu236iia",
    "code": "FS-018",
    "creado": "2026-11-26T12:07:22.780170Z",
-   "name": "Aros Galleta de Jengibre Moño Rosa",
+   "name": "Aros Galleta de Jengibre Cinta Rosa",
    "offer": 0,
-   "price": 0,
-   "stock": false
+   "price": 6990,
+   "stock": true
   },
   "Q9yxVez5XrSH1ZMdwfgg": {
    "cantidad": null,
@@ -862,14 +862,14 @@
    "stock": true
   },
   "ZWIObaCSGWiP0LEAPyQb": {
-   "cantidad": null,
+   "cantidad": 3,
    "category": "cmu236iia",
    "code": "FS-021",
    "creado": "2026-11-26T12:07:28.369519Z",
    "name": "Aros Reno Corbatita",
    "offer": 0,
-   "price": 0,
-   "stock": false
+   "price": 6990,
+   "stock": true
   },
   "aqtL1fdmAUzs10VC08c8": {
    "cantidad": 1,
@@ -892,14 +892,14 @@
    "stock": true
   },
   "bO8rOQSu6sWqyuEW0i4K": {
-   "cantidad": null,
+   "cantidad": 3,
    "category": "cmu236iia",
    "code": "FS-017",
    "creado": "2026-11-26T12:07:20.920494Z",
    "name": "Aros Galleta de Jengibre",
    "offer": 0,
-   "price": 0,
-   "stock": false
+   "price": 6990,
+   "stock": true
   },
   "bWtd00vHwKzFkjaeffC4": {
    "cantidad": null,
@@ -942,14 +942,14 @@
    "stock": true
   },
   "btaSa8eXjzNqxzGQxUGY": {
-   "cantidad": null,
+   "cantidad": 3,
    "category": "cmu236iia",
    "code": "FS-026",
    "creado": "2026-11-26T12:07:37.940776Z",
-   "name": "Aros Árbol Blanco Argolla",
+   "name": "Aros Árbol de Navidad Nieve Argolla",
    "offer": 0,
-   "price": 0,
-   "stock": false
+   "price": 5990,
+   "stock": true
   },
   "bwxbxVpD6aDybCyaNGzU": {
    "cantidad": null,
@@ -1212,14 +1212,14 @@
    "stock": true
   },
   "oopD6Es20zGdP1sj5es4": {
-   "cantidad": null,
+   "cantidad": 3,
    "category": "cmu236iia",
    "code": "FS-019",
    "creado": "2026-11-26T12:07:24.670875Z",
    "name": "Aros Muñeco de Nieve",
    "offer": 0,
-   "price": 0,
-   "stock": false
+   "price": 7990,
+   "stock": true
   },
   "ou8mVeD4EJmmhGnrkag9": {
    "cantidad": null,
@@ -1822,14 +1822,14 @@
    "stock": true
   },
   "vp0MZhd4eTWYJv0mj60m": {
-   "cantidad": null,
+   "cantidad": 3,
    "category": "cmu236iia",
    "code": "FS-028",
    "creado": "2026-11-26T12:07:41.860029Z",
    "name": "Aros Campana Copo de Nieve",
    "offer": 0,
-   "price": 0,
-   "stock": false
+   "price": 5990,
+   "stock": true
   },
   "wHzO7nssf7AULMxoKBAj": {
    "cantidad": 3,
@@ -1882,24 +1882,24 @@
    "stock": true
   },
   "zN2DvxkCR1EtV0wxerAg": {
-   "cantidad": null,
+   "cantidad": 3,
    "category": "otros",
    "code": "OT-031",
    "creado": "2026-11-24T13:26:39.064042Z",
    "name": "Aros Rectángulo Negro Lunares",
    "offer": 0,
-   "price": 0,
-   "stock": false
+   "price": 4990,
+   "stock": true
   },
   "za0msnMZSKmwGkplc37Z": {
-   "cantidad": null,
+   "cantidad": 3,
    "category": "cmu236iia",
    "code": "FS-029",
    "creado": "2026-11-26T12:07:43.748498Z",
    "name": "Aros Círculo Copo de Nieve",
    "offer": 0,
-   "price": 0,
-   "stock": false
+   "price": 3990,
+   "stock": true
   },
   "zod71DHxmroHB7WA4BrJ": {
    "cantidad": null,

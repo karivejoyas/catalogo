@@ -159,6 +159,20 @@
 - [Aros Fiestas Patrias Mostacillas](https://karivejoyas.github.io/catalogo/p/FS-014.html) (FS-014): $8.000, Aprox. 5cm
 - [Aros Fiestas Patrias Cristales](https://karivejoyas.github.io/catalogo/p/FS-015.html) (FS-015): $6.000, Aprox. 3cm
 - [Charm Animal Print](https://karivejoyas.github.io/catalogo/p/FS-016.html) (FS-016): $6.990, Aprox. 5cm
+- [Aros Galleta de Jengibre](https://karivejoyas.github.io/catalogo/p/FS-017.html) (FS-017): $6.990, 4 cm de alto aprox
+- [Aros Galleta de Jengibre Cinta Rosa](https://karivejoyas.github.io/catalogo/p/FS-018.html) (FS-018): $6.990, 4 cm de alto aprox
+- [Aros Muñeco de Nieve](https://karivejoyas.github.io/catalogo/p/FS-019.html) (FS-019): $7.990, 5 cm de alto aprox
+- [Aros Reno](https://karivejoyas.github.io/catalogo/p/FS-020.html) (FS-020): $5.990, 4 cm de alto aprox
+- [Aros Reno Corbatita](https://karivejoyas.github.io/catalogo/p/FS-021.html) (FS-021): $6.990, 4.5 cm de alto aprox
+- [Aros Reno Flor Roja](https://karivejoyas.github.io/catalogo/p/FS-022.html) (FS-022): $6.990, 4 cm de alto aprox
+- [Aros Árbol de Navidad](https://karivejoyas.github.io/catalogo/p/FS-023.html) (FS-023): $4.990, 3.5 cm de alto aprox
+- [Aros Árbol de Navidad Estrella](https://karivejoyas.github.io/catalogo/p/FS-024.html) (FS-024): $4.990, 4 cm de alto aprox
+- [Aros Árbol de Navidad Nieve](https://karivejoyas.github.io/catalogo/p/FS-025.html) (FS-025): $4.990, 3.5 cm de alto aprox
+- [Aros Árbol de Navidad Nieve Argolla](https://karivejoyas.github.io/catalogo/p/FS-026.html) (FS-026): $5.990, 3.5 cm de alto aprox
+- [Aros Corona Navideña](https://karivejoyas.github.io/catalogo/p/FS-027.html) (FS-027): $5.990, 3.5 cm de alto aprox
+- [Aros Campana Copo de Nieve](https://karivejoyas.github.io/catalogo/p/FS-028.html) (FS-028): $5.990, 3.5 cm de alto aprox
+- [Aros Círculo Copo de Nieve](https://karivejoyas.github.io/catalogo/p/FS-029.html) (FS-029): $3.990, 3 cm de alto aprox
+- [Aros Botón Copo de Nieve](https://karivejoyas.github.io/catalogo/p/FS-030.html) (FS-030): $3.990, 2 cm de alto aprox
 - [Donuts Celeste](https://karivejoyas.github.io/catalogo/p/OT-001.html) (OT-001): $4.990, Aprox. 2.5cm
 - [Charms Donut Marino](https://karivejoyas.github.io/catalogo/p/OT-002.html) (OT-002): $4.990, Aprox. 2.5cm
 - [Donuts Rosa](https://karivejoyas.github.io/catalogo/p/OT-003.html) (OT-003): $4.990, Aprox. 2.5cm
@@ -188,6 +202,7 @@
 - [Aros Corazón Lunares Margarita](https://karivejoyas.github.io/catalogo/p/OT-028.html) (OT-028): $6.990, 4 cm de alto aprox
 - [Aros Corazón Doble Negro](https://karivejoyas.github.io/catalogo/p/OT-029.html) (OT-029): $6.990, 4 cm de alto aprox
 - [Aros Gota Lunares](https://karivejoyas.github.io/catalogo/p/OT-030.html) (OT-030): $5.990, 4 cm de alto aprox
+- [Aros Rectángulo Negro Lunares](https://karivejoyas.github.io/catalogo/p/OT-031.html) (OT-031): $4.990, 4.5 cm de alto aprox
 - [Aros Arco Flor Lunares](https://karivejoyas.github.io/catalogo/p/OT-032.html) (OT-032): $6.990, 4 cm de alto aprox
 - [Aros Margaritas Doble](https://karivejoyas.github.io/catalogo/p/OT-033.html) (OT-033): $7.990, 4,5 cm de alto
 - [Topos Botón Celeste](https://karivejoyas.github.io/catalogo/p/OT-034.html) (OT-034): $5.990, Aprox. 1.2cm

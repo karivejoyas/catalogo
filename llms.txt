@@ -22,187 +22,186 @@
 
 ## Productos disponibles
 
-- [Aros Media Flor Morada](https://karivejoyas.github.io/catalogo/p/FL-002.html) (FL-002): $8.990, Aprox. 5cm de diámetro
-- [Aros Media Flor Petróleo](https://karivejoyas.github.io/catalogo/p/FL-003.html) (FL-003): $8.990, Aprox. 5cm de diámetro
-- [Aros Media Flor Naranja](https://karivejoyas.github.io/catalogo/p/FL-004.html) (FL-004): $8.990, Aprox. 5cm de diámetro
-- [Aros Media Flor Negra](https://karivejoyas.github.io/catalogo/p/FL-005.html) (FL-005): $8.990, Aprox. 5cm de diámetro
-- [Aros Media Flor Cobre](https://karivejoyas.github.io/catalogo/p/FL-006.html) (FL-006): $8.990, Aprox. 5cm de diámetro
-- [Aros Media Flor Blanco Perla](https://karivejoyas.github.io/catalogo/p/FL-007.html) (FL-007): $8.990, Aprox. 5cm de diámetro
-- [Argollas Flores Plateadas](https://karivejoyas.github.io/catalogo/p/FL-009.html) (FL-009): $6.990, Aprox. 3.5cm de diámetro
-- [Aros Flores Doradas](https://karivejoyas.github.io/catalogo/p/FL-010.html) (FL-010): $8.990, Aprox. 3.5cm de diámetro
-- [Aros Flores Plateadas](https://karivejoyas.github.io/catalogo/p/FL-011.html) (FL-011): $8.990, Aprox. 3.5cm de diámetro
-- [Argollas Flores Doradas](https://karivejoyas.github.io/catalogo/p/FL-012.html) (FL-012): $8.990, Aprox. 3.5cm de diámetro
-- [Aros Margarita Blancas](https://karivejoyas.github.io/catalogo/p/FL-013.html) (FL-013): $4.990, Aprox. 2.5cm de diámetro
-- [Aros Margarita Blanco Perla](https://karivejoyas.github.io/catalogo/p/FL-014.html) (FL-014): $4.990, Aprox. 2.5cm de diámetro
-- [Aros Media Margarita Blanco Perla](https://karivejoyas.github.io/catalogo/p/FL-015.html) (FL-015): $5.990, Aprox. 4cm de largo
-- [Aros Margarita Pequeñas Blanco Perla](https://karivejoyas.github.io/catalogo/p/FL-016.html) (FL-016): $2.990, Aprox. 1.5cm de diámetro
-- [Aros Margaritas Pequeñas Rojas](https://karivejoyas.github.io/catalogo/p/FL-017.html) (FL-017): $2.990, Aprox. 1.5cm de diámetro
-- [Aros Margaritas Pequeñas Blancas](https://karivejoyas.github.io/catalogo/p/FL-018.html) (FL-018): $2.990, Aprox. 1.5cm de largo
-- [Aros Flor Argolla Celeste Brillos](https://karivejoyas.github.io/catalogo/p/FL-019.html) (FL-019): $6.990, Aprox. 3.5 cm
-- [Aros Flor Argolla Cobre](https://karivejoyas.github.io/catalogo/p/FL-020.html) (FL-020): $8.990, Aprox. 3.5 cm
-- [Aros Flor Argolla Mostaza Brillos](https://karivejoyas.github.io/catalogo/p/FL-022.html) (FL-022): $8.990, Aprox. 3.5 cm
-- [Aros Flor Margarita](https://karivejoyas.github.io/catalogo/p/FL-023.html) (FL-023): $6.990, Aprox. 5 cm de alto(con argolla) y 3 de ancho
-- [Aros Flor Rosa](https://karivejoyas.github.io/catalogo/p/FL-024.html) (FL-024): $5.990, Aprox. 5 cm de alto(con argolla) y 3 de ancho
-- [Aros Flor Rosado](https://karivejoyas.github.io/catalogo/p/FL-025.html) (FL-025): $5.990, Aprox. 5 cm de alto(con argolla) y 3 de ancho
-- [Aros Argolla Flor Roja](https://karivejoyas.github.io/catalogo/p/FL-026.html) (FL-026): $5.990, Aprox. 5 cm de alto(con argolla) y 3 de ancho
-- [Aros Media-Flor Argolla Margarita](https://karivejoyas.github.io/catalogo/p/FL-027.html) (FL-027): $5.990, Aprox. 5 cm de alto(con argolla) y 2.5 de ancho
-- [Aros Flor Roja](https://karivejoyas.github.io/catalogo/p/FL-028.html) (FL-028): $5.990, Aprox. 4 cm de alto(con argolla) y 3 de ancho
-- [Aros Media Flor Roja](https://karivejoyas.github.io/catalogo/p/FL-029.html) (FL-029): $6.990, 4 cm de alto y 2.5 cm de ancho aprox.
-- [Aros Mini Girasol](https://karivejoyas.github.io/catalogo/p/FL-030.html) (FL-030): $4.990, 2 cm de diámetro aprox
-- [Aros Flor Grande Azul](https://karivejoyas.github.io/catalogo/p/FL-031.html) (FL-031): $7.990, 4.5 cm de diámetro aprox
-- [Aros Girasol Mediano](https://karivejoyas.github.io/catalogo/p/FL-032.html) (FL-032): $7.990, 3.5 cm de diámetro (Solo La Flor)
-- [Aros Girasol Grande](https://karivejoyas.github.io/catalogo/p/FL-033.html) (FL-033): $9.990, 5 cm de diámetro aprox (Solo la Flor)
-- [Aros Flor Verde Olivo](https://karivejoyas.github.io/catalogo/p/FL-034.html) (FL-034): $7.990, 3.5 cm de diámetro
-- [Argollas Flores Blancas Brillos](https://karivejoyas.github.io/catalogo/p/FL-035.html) (FL-035): $8.990, Aprox. 3.5cm de diámetro
-- [Aros Flor Negro con Puntos](https://karivejoyas.github.io/catalogo/p/FL-036.html) (FL-036): $6.990, 3.5 cm de diámetro aprox
-- [Aros Charm Flor Plateada](https://karivejoyas.github.io/catalogo/p/CH-001.html) (CH-001): $6.990, Aprox. 4cm de diámetro
-- [Aros Charm Corazón Celeste](https://karivejoyas.github.io/catalogo/p/CH-002.html) (CH-002): $6.990, Aprox. 2.5cm
-- [Aros Charm Flor Dorada](https://karivejoyas.github.io/catalogo/p/CH-003.html) (CH-003): $6.990, Aprox. 3cm de diámetro
-- [Aros Charm Flor Celeste](https://karivejoyas.github.io/catalogo/p/CH-004.html) (CH-004): $4.990, Aprox. 2cm
-- [Charm Flor Celeste Dorado](https://karivejoyas.github.io/catalogo/p/CH-005.html) (CH-005): $6.990, Aprox. 2cm
-- [Charms Flor Blanca Dorado](https://karivejoyas.github.io/catalogo/p/CH-006.html) (CH-006): $6.990, Argolla dorada · flor blanca
-- [Charms Flor Blanca Plateado](https://karivejoyas.github.io/catalogo/p/CH-007.html) (CH-007): $6.990, Argolla plateada · flor blanca
-- [Aros Charm Donut Dorado](https://karivejoyas.github.io/catalogo/p/CH-008.html) (CH-008): $5.990, Aprox. 2.5cm
-- [Aros Charms Donut Verde](https://karivejoyas.github.io/catalogo/p/CH-009.html) (CH-009): $6.990, Aprox. 2.5cm
-- [Aros Charms Corazón Mostaza](https://karivejoyas.github.io/catalogo/p/CH-010.html) (CH-010): $6.990, Aprox. 2.5cm
-- [Aros Charms Corazón Rosa](https://karivejoyas.github.io/catalogo/p/CH-011.html) (CH-011): $6.990, Aprox. 2.5cm
-- [Aros Charms Flor Cobre](https://karivejoyas.github.io/catalogo/p/CH-012.html) (CH-012): $6.990, Aprox. 2cm
-- [Aros Charms Flor Azul](https://karivejoyas.github.io/catalogo/p/CH-013.html) (CH-013): $6.990, Aprox. 2cm
-- [Aros Charms Animal Print](https://karivejoyas.github.io/catalogo/p/CH-014.html) (CH-014): $6.990, Aprox. 3cm
-- [Aros Charms Rosa Brillos](https://karivejoyas.github.io/catalogo/p/CH-015.html) (CH-015): $6.990, Aprox. 2cm
-- [Aros Charms Azul Rayas](https://karivejoyas.github.io/catalogo/p/CH-016.html) (CH-016): $6.990, Aprox. 4cm
-- [Argollas Cristal Amarillo](https://karivejoyas.github.io/catalogo/p/AG-001.html) (AG-001): $8.990, Aprox. 4cm de Ancho y 3cm de Largo
-- [Argollas Luna Azul](https://karivejoyas.github.io/catalogo/p/AG-002.html) (AG-002): $9.990, Aprox. 4cm de Ancho y 3.5cm de Largo
-- [Argollas Cristal Verde Olivo](https://karivejoyas.github.io/catalogo/p/AG-003.html) (AG-003): $5.990, Aprox. 3cm de Ancho y 3cm de Largo
-- [Argollas Cristal Rojo](https://karivejoyas.github.io/catalogo/p/AG-004.html) (AG-004): $7.990, Aprox. 4cm
-- [Argollas Cristal Rojo Intenso](https://karivejoyas.github.io/catalogo/p/AG-005.html) (AG-005): $5.990, Aprox. 3.5cm
-- [Argollas Luna Turquesa](https://karivejoyas.github.io/catalogo/p/AG-006.html) (AG-006): $9.990, Aprox. 4cm de Ancho y 3.5cm de Largo
-- [Argollas Luna Lila](https://karivejoyas.github.io/catalogo/p/AG-007.html) (AG-007): $9.990, Aprox. 4cm de Ancho y 3.5cm de Largo
-- [Argollas Luna Negra](https://karivejoyas.github.io/catalogo/p/AG-008.html) (AG-008): $9.990, Aprox. 4cm de Ancho y 3.5cm de Largo
-- [Argollas Cristal Multicolor](https://karivejoyas.github.io/catalogo/p/AG-009.html) (AG-009): $5.990, Aprox. 3.5cm
-- [Argollas Cristal Transparente](https://karivejoyas.github.io/catalogo/p/AG-010.html) (AG-010): $5.990, Aprox. 3.5cm
-- [Argollas Mostacillas](https://karivejoyas.github.io/catalogo/p/AG-011.html) (AG-011): $8.990, Aprox. 4cm
-- [Argollas Cristal Turquesa](https://karivejoyas.github.io/catalogo/p/AG-012.html) (AG-012): $5.990, Aprox. 3cm
-- [Argollas Abanico Negro](https://karivejoyas.github.io/catalogo/p/AG-013.html) (AG-013): $12.990, Aprox. 7cm
-- [Argolla Cristal Aurora Azul](https://karivejoyas.github.io/catalogo/p/AG-014.html) (AG-014): $7.990, Aprox. 3cm
-- [Argollas Mandala Dorado](https://karivejoyas.github.io/catalogo/p/AG-015.html) (AG-015): $10.990, Tejido a mano · dorado
-- [Argolla Cristal Aurora Blanco](https://karivejoyas.github.io/catalogo/p/AG-016.html) (AG-016): $7.990, Aprox. 3cm
-- [Argolla Cristal Aurora Rosa](https://karivejoyas.github.io/catalogo/p/AG-018.html) (AG-018): $7.990, Aprox. 3cm
-- [Argollas Cristal Rosa](https://karivejoyas.github.io/catalogo/p/AG-019.html) (AG-019): $5.990, Aprox. 3cm
-- [Argollas Mandala Estrella](https://karivejoyas.github.io/catalogo/p/AG-020.html) (AG-020): $10.990, Aprox. 4cm de alto y de ancho 3cm
-- [Argollas Cristal Verde](https://karivejoyas.github.io/catalogo/p/AG-021.html) (AG-021): $4.990, Aprox. 2.5cm
-- [Argollas Cristal Naranja](https://karivejoyas.github.io/catalogo/p/AG-022.html) (AG-022): $5.990, Aprox. 3cm
-- [Argollas Cristal Negro](https://karivejoyas.github.io/catalogo/p/AG-023.html) (AG-023): $4.990, Aprox. 2.5cm
-- [Argollas Cristal Celeste](https://karivejoyas.github.io/catalogo/p/AG-024.html) (AG-024): $4.990, Aprox. 2.5cm
-- [Argollas Cristal Jade Verde](https://karivejoyas.github.io/catalogo/p/AG-025.html) (AG-025): $5.990, Aprox. 3cm
-- [Argollas Cristal Lila](https://karivejoyas.github.io/catalogo/p/AG-026.html) (AG-026): $5.990, Aprox. 3cm
-- [Argollas Cristal Gris Humo](https://karivejoyas.github.io/catalogo/p/AG-027.html) (AG-027): $4.990, Aprox. 2.5cm
-- [Argollas de Cristal Azul](https://karivejoyas.github.io/catalogo/p/AG-028.html) (AG-028): $10.990, 4 cm de alto y 3 cm de ancho aprox
-- [Argollas de Mandala Estrella](https://karivejoyas.github.io/catalogo/p/AG-029.html) (AG-029): $10.990, 4 cm de alto y 3 cm de ancho
-- [Aros Corazón Verde Lima](https://karivejoyas.github.io/catalogo/p/TP-007.html) (TP-007): $2.990, Aprox. 2cm
-- [Aros Corazón Animal Print](https://karivejoyas.github.io/catalogo/p/TP-008.html) (TP-008): $6.990, Aprox. 4cm
-- [Aros Corazón Animal Print](https://karivejoyas.github.io/catalogo/p/TP-009.html) (TP-009): $2.990, Aprox. 2cm
-- [Aros Corazón Celeste Glitter](https://karivejoyas.github.io/catalogo/p/TP-010.html) (TP-010): $2.990, Aprox. 2cm
-- [Aros Corazón Blanco Perla](https://karivejoyas.github.io/catalogo/p/TP-011.html) (TP-011): $2.990, Aprox. 2cm
-- [Aros Corazón Negro](https://karivejoyas.github.io/catalogo/p/TP-012.html) (TP-012): $2.990, Aprox. 2cm
-- [Aros Corazón Mármol Azul](https://karivejoyas.github.io/catalogo/p/TP-013.html) (TP-013): $5.990, Aprox. 3 cm
-- [Aros Corazón Celeste Glitter](https://karivejoyas.github.io/catalogo/p/TP-014.html) (TP-014): $5.990, Aprox. 3 cm
-- [Aros Corazón Animal Print](https://karivejoyas.github.io/catalogo/p/TP-015.html) (TP-015): $5.990, Aprox. 3 cm
-- [Aros Corazón Blanco Perla](https://karivejoyas.github.io/catalogo/p/TP-016.html) (TP-016): $5.990, Aprox. 3 cm
-- [Aros Corazón Verde Lima](https://karivejoyas.github.io/catalogo/p/TP-017.html) (TP-017): $5.990, Aprox. 3 cm
-- [Aros Corazón Negro](https://karivejoyas.github.io/catalogo/p/TP-018.html) (TP-018): $5.990, Aprox. 3 cm
-- [Aros Tres Corazones Rosa Brillante](https://karivejoyas.github.io/catalogo/p/TP-019.html) (TP-019): $7.990, Aprox. 5cm
-- [Aros Corazones Rosa Brillante](https://karivejoyas.github.io/catalogo/p/TP-020.html) (TP-020): $5.990, Aprox. 5cm(Con Argolla)
-- [Aros Flor Corazón Puntos](https://karivejoyas.github.io/catalogo/p/TP-021.html) (TP-021): $6.990, 4 cm de alto y 2 cm de ancho aprox
-- [Aros Rosa Corazón](https://karivejoyas.github.io/catalogo/p/TP-022.html) (TP-022): $6.990, 4 cm de alto y 2 cm de ancho aprox
-- [Aros Flor Corazón Rosa Rayas](https://karivejoyas.github.io/catalogo/p/TP-023.html) (TP-023): $6.990, 4 cm de alto y 2 cm de ancho aprox
-- [Aros Flor Corazón Lila](https://karivejoyas.github.io/catalogo/p/TP-024.html) (TP-024): $6.990, 4 cm de alto y 2 cm de ancho aprox
-- [Aros Flor Corazón Margarita](https://karivejoyas.github.io/catalogo/p/TP-025.html) (TP-025): $3.990, 3.5 cm de alto y 2cm de ancho aprox
-- [Aros Corazón Negro Animal Print](https://karivejoyas.github.io/catalogo/p/TP-026.html) (TP-026): $5.990, 3 cm de alto y 2.5 de ancho aprox
-- [Aros Corazón Beige Animal Print](https://karivejoyas.github.io/catalogo/p/TP-027.html) (TP-027): $2.990, 2cm aprox
-- [Aros Corazón Negro Puntos](https://karivejoyas.github.io/catalogo/p/TP-028.html) (TP-028): $5.990, Aprox. 3 cm
-- [Aros Corazón Blanco Puntos](https://karivejoyas.github.io/catalogo/p/TP-029.html) (TP-029): $6.990, 3 cm de alto aprox
-- [Aros Corazón Beige Animal Print](https://karivejoyas.github.io/catalogo/p/TP-030.html) (TP-030): $5.990, 3 cm de alto aprox
-- [Aros Mini Corazón Rojo](https://karivejoyas.github.io/catalogo/p/TP-031.html) (TP-031): $2.990, 2 cm de alto aprox
-- [Aros Rosa Corazón Lila](https://karivejoyas.github.io/catalogo/p/TP-032.html) (TP-032): $6.990, 4 cm de alto y 2 cm de ancho aprox
-- [Aros Rosa Corazón Blanco Perla](https://karivejoyas.github.io/catalogo/p/TP-033.html) (TP-033): $6.990, 4 cm de alto y 2 cm de ancho aprox
-- [Aros Rosa Corazón Rojo](https://karivejoyas.github.io/catalogo/p/TP-034.html) (TP-034): $6.990, 4 cm de alto y 2 cm de ancho aprox
-- [Aros Flor Corazón Lila Rayas](https://karivejoyas.github.io/catalogo/p/TP-035.html) (TP-035): $6.990, Medida: 4 cm de alto y 2 cm de ancho aprox
-- [Aros Corazón Rojo](https://karivejoyas.github.io/catalogo/p/TP-036.html) (TP-036): $5.990, 5 cm aprox con Argolla
-- [Topos Corazón Celeste](https://karivejoyas.github.io/catalogo/p/TP-037.html) (TP-037): $5.990, Aprox. 2cm
-- [Aros Concha Arena Plateado](https://karivejoyas.github.io/catalogo/p/MA-001.html) (MA-001): $6.990, Aprox. 3.5cm(Con Argolla)
-- [Aros Concha Blanca Dorado](https://karivejoyas.github.io/catalogo/p/MA-002.html) (MA-002): $6.990, Aprox. 3.5cm(Con Argolla)
-- [Aros Estrella de Mar Arena Plateado](https://karivejoyas.github.io/catalogo/p/MA-003.html) (MA-003): $6.990, Aprox. 3.5cm(Con Argolla)
-- [Aros Conchita Blanca Plateado](https://karivejoyas.github.io/catalogo/p/MA-004.html) (MA-004): $6.990, Aprox. 3.5cm(Con Argolla)
-- [Aros Conchita Blanca Dorado](https://karivejoyas.github.io/catalogo/p/MA-005.html) (MA-005): $6.990, Aprox. 3.5cm(Con Argolla)
-- [Aros Conchita Arena Dorado](https://karivejoyas.github.io/catalogo/p/MA-006.html) (MA-006): $6.990, Aprox. 3.5cm(Con Argolla)
-- [Aros Concha Blanca Plateado](https://karivejoyas.github.io/catalogo/p/MA-007.html) (MA-007): $6.990, Aprox. 3.5cm(Con Argolla)
-- [Aros Conchita Blanca Dorado](https://karivejoyas.github.io/catalogo/p/MA-008.html) (MA-008): $6.990, Aprox. 3.5cm(Con Argolla)
-- [Aros Concha Arena Dorado](https://karivejoyas.github.io/catalogo/p/MA-009.html) (MA-009): $6.990, Aprox. 3.5cm(Con Argolla)
-- [Aros Conchita Arena Plateado](https://karivejoyas.github.io/catalogo/p/MA-010.html) (MA-010): $6.990, Aprox. 3.5cm(Con Argolla)
-- [Aros Estrella de Mar Arena Dorado](https://karivejoyas.github.io/catalogo/p/MA-011.html) (MA-011): $6.990, Aprox. 3.5cm(Con Argolla)
-- [Aros Conchita Arena Dorado](https://karivejoyas.github.io/catalogo/p/MA-012.html) (MA-012): $6.990, Aprox. 3.5cm(Con Argolla)
-- [Aros Conchitas Mármol Azul](https://karivejoyas.github.io/catalogo/p/MA-013.html) (MA-013): $6.990, Aprox. 3.5cm
-- [Aros Corazón Rojo](https://karivejoyas.github.io/catalogo/p/FS-001.html) (FS-001): $5.990, Aprox. 5cm
-- [Aros Charm Flor Patria Dorado](https://karivejoyas.github.io/catalogo/p/FS-002.html) (FS-002): $6.000, Aprox. 2.5cm
-- [Aros Charm Flor Patria Plateado](https://karivejoyas.github.io/catalogo/p/FS-003.html) (FS-003): $6.000, Aprox. 2.5cm
-- [Aros Flores Tricolor](https://karivejoyas.github.io/catalogo/p/FS-004.html) (FS-004): $6.000, Aprox. 4.5cm
-- [Aros Corazones Tricolor Plateado](https://karivejoyas.github.io/catalogo/p/FS-005.html) (FS-005): $6.000, Aprox. 4.5cm
-- [Aros Corazón Tricolor Pequeño](https://karivejoyas.github.io/catalogo/p/FS-006.html) (FS-006): $3.000, Aprox. 2cm
-- [Aros Flores Tricolor](https://karivejoyas.github.io/catalogo/p/FS-007.html) (FS-007): $6.000, Aprox. 4.5cm
-- [Aros Corazón Tricolor Grande](https://karivejoyas.github.io/catalogo/p/FS-008.html) (FS-008): $5.000, Aprox. 5cm
-- [Aros Círculos Tricolor](https://karivejoyas.github.io/catalogo/p/FS-009.html) (FS-009): $4.000, Aprox. 4.5cm
-- [Aros Remolino](https://karivejoyas.github.io/catalogo/p/FS-010.html) (FS-010): $8.000, Aprox. 4cm
-- [Aros Estrellas Tricolor](https://karivejoyas.github.io/catalogo/p/FS-011.html) (FS-011): $5.000, Aprox. 4cm
-- [Aros Corazón Tricolor Dorado](https://karivejoyas.github.io/catalogo/p/FS-012.html) (FS-012): $6.000, Aprox. 4.5cm
-- [Aros Corazón Pequeño](https://karivejoyas.github.io/catalogo/p/FS-013.html) (FS-013): $3.000, Aprox. 2cm
-- [Aros Fiestas Patrias Mostacillas](https://karivejoyas.github.io/catalogo/p/FS-014.html) (FS-014): $8.000, Aprox. 5cm
-- [Aros Fiestas Patrias Cristales](https://karivejoyas.github.io/catalogo/p/FS-015.html) (FS-015): $6.000, Aprox. 3cm
-- [Charm Animal Print](https://karivejoyas.github.io/catalogo/p/FS-016.html) (FS-016): $6.990, Aprox. 5cm
-- [Aros Galleta de Jengibre](https://karivejoyas.github.io/catalogo/p/FS-017.html) (FS-017): $6.990, 4 cm de alto aprox
-- [Aros Galleta de Jengibre Cinta Rosa](https://karivejoyas.github.io/catalogo/p/FS-018.html) (FS-018): $6.990, 4 cm de alto aprox
-- [Aros Muñeco de Nieve](https://karivejoyas.github.io/catalogo/p/FS-019.html) (FS-019): $7.990, 5 cm de alto aprox
-- [Aros Reno](https://karivejoyas.github.io/catalogo/p/FS-020.html) (FS-020): $5.990, 4 cm de alto aprox
-- [Aros Reno Corbatita](https://karivejoyas.github.io/catalogo/p/FS-021.html) (FS-021): $6.990, 4.5 cm de alto aprox
-- [Aros Reno Flor Roja](https://karivejoyas.github.io/catalogo/p/FS-022.html) (FS-022): $6.990, 4 cm de alto aprox
-- [Aros Árbol de Navidad](https://karivejoyas.github.io/catalogo/p/FS-023.html) (FS-023): $4.990, 3.5 cm de alto aprox
-- [Aros Árbol de Navidad Estrella](https://karivejoyas.github.io/catalogo/p/FS-024.html) (FS-024): $4.990, 4 cm de alto aprox
-- [Aros Árbol de Navidad Nieve](https://karivejoyas.github.io/catalogo/p/FS-025.html) (FS-025): $4.990, 3.5 cm de alto aprox
-- [Aros Árbol de Navidad Nieve Argolla](https://karivejoyas.github.io/catalogo/p/FS-026.html) (FS-026): $5.990, 3.5 cm de alto aprox
-- [Aros Corona Navideña](https://karivejoyas.github.io/catalogo/p/FS-027.html) (FS-027): $5.990, 3.5 cm de alto aprox
-- [Aros Campana Copo de Nieve](https://karivejoyas.github.io/catalogo/p/FS-028.html) (FS-028): $5.990, 3.5 cm de alto aprox
-- [Aros Círculo Copo de Nieve](https://karivejoyas.github.io/catalogo/p/FS-029.html) (FS-029): $3.990, 3 cm de alto aprox
-- [Aros Botón Copo de Nieve](https://karivejoyas.github.io/catalogo/p/FS-030.html) (FS-030): $3.990, 2 cm de alto aprox
-- [Donuts Celeste](https://karivejoyas.github.io/catalogo/p/OT-001.html) (OT-001): $4.990, Aprox. 2.5cm
-- [Charms Donut Marino](https://karivejoyas.github.io/catalogo/p/OT-002.html) (OT-002): $4.990, Aprox. 2.5cm
-- [Donuts Rosa](https://karivejoyas.github.io/catalogo/p/OT-003.html) (OT-003): $4.990, Aprox. 2.5cm
-- [Aros Corazón Rombo Mármol Azul](https://karivejoyas.github.io/catalogo/p/OT-004.html) (OT-004): $6.990, Aprox. 5cm
-- [Aros Corazón Mármol Azul](https://karivejoyas.github.io/catalogo/p/OT-005.html) (OT-005): $6.990, Aprox. 4.5cm
-- [Aros Gota Mármol Azul](https://karivejoyas.github.io/catalogo/p/OT-006.html) (OT-006): $6.990, Aprox. 4.5cm
-- [Aros Corazón Hojitas Brillos](https://karivejoyas.github.io/catalogo/p/OT-007.html) (OT-007): $6.990, Aprox. 6cm
-- [Aros Figuras Brillos](https://karivejoyas.github.io/catalogo/p/OT-008.html) (OT-008): $8.990, Aprox. 6cm
-- [Aros Hojitas Brillos](https://karivejoyas.github.io/catalogo/p/OT-009.html) (OT-009): $8.990, Aprox. 6cm
-- [Aros Azul Rayas](https://karivejoyas.github.io/catalogo/p/OT-010.html) (OT-010): $6.990, Aprox. 4cm
-- [Aros Verde Lima Rayas](https://karivejoyas.github.io/catalogo/p/OT-011.html) (OT-011): $6.990, Aprox. 5cm
-- [Aros Aros Hojitas Beige Animal Print](https://karivejoyas.github.io/catalogo/p/OT-012.html) (OT-012): $8.990, Aprox. 6cm
-- [Aros Serpiente Negra con Dorado](https://karivejoyas.github.io/catalogo/p/OT-014.html) (OT-014): $6.990, 5.5 cm de alto aprox
-- [Aros Serpiente Gris Humo Dorado](https://karivejoyas.github.io/catalogo/p/OT-015.html) (OT-015): $6.990, 5.5 cm de alto aprox
-- [Aros Serpiente Flores Rojas](https://karivejoyas.github.io/catalogo/p/OT-016.html) (OT-016): $6.990, 5,5 cm de alto aprox
-- [Aros Gato Negro Collar de Flor](https://karivejoyas.github.io/catalogo/p/OT-017.html) (OT-017): $7.990, 4 cm de alto aprox
-- [Aros Gato Negro Flor Roja](https://karivejoyas.github.io/catalogo/p/OT-018.html) (OT-018): $7.990, 4 cm de alto aprox
-- [Aros Gato Negro Brillante](https://karivejoyas.github.io/catalogo/p/OT-019.html) (OT-019): $7.990, 4 cm de alto aprox
-- [Aros Gato Negro Texturizado Dorado](https://karivejoyas.github.io/catalogo/p/OT-020.html) (OT-020): $7.990, 4 cm de alto aprox
-- [Aros Gatito Texturizado Negro](https://karivejoyas.github.io/catalogo/p/OT-021.html) (OT-021): $6.990, 4 cm de alto aprox
-- [Aros Cinta Negra](https://karivejoyas.github.io/catalogo/p/OT-022.html) (OT-022): $4.990, 3 cm de alto aprox
-- [Aros Cinta Negra Lunares Dorado](https://karivejoyas.github.io/catalogo/p/OT-023.html) (OT-023): $4.990, 3 cm de alto aprox
-- [Aros Cinta Negra Lunares](https://karivejoyas.github.io/catalogo/p/OT-024.html) (OT-024): $4.990, 3 cm de alto aprox
-- [Aros Cinta Blanca Lunares Dorado](https://karivejoyas.github.io/catalogo/p/OT-025.html) (OT-025): $4.990, 2,5 cm de alto aprox
-- [Aros Cinta Blanca Lunares Plateado](https://karivejoyas.github.io/catalogo/p/OT-026.html) (OT-026): $4.990, 2,5 cm de alto aprox
-- [Aros Cinta Roja](https://karivejoyas.github.io/catalogo/p/OT-027.html) (OT-027): $4.990, 3 cm de alto aprox
-- [Aros Corazón Lunares Margarita](https://karivejoyas.github.io/catalogo/p/OT-028.html) (OT-028): $6.990, 4 cm de alto aprox
-- [Aros Corazón Doble Negro](https://karivejoyas.github.io/catalogo/p/OT-029.html) (OT-029): $6.990, 4 cm de alto aprox
-- [Aros Gota Lunares](https://karivejoyas.github.io/catalogo/p/OT-030.html) (OT-030): $5.990, 4 cm de alto aprox
-- [Aros Rectángulo Negro Lunares](https://karivejoyas.github.io/catalogo/p/OT-031.html) (OT-031): $4.990, 4.5 cm de alto aprox
-- [Aros Arco Flor Lunares](https://karivejoyas.github.io/catalogo/p/OT-032.html) (OT-032): $6.990, 4 cm de alto aprox
-- [Aros Margaritas Doble](https://karivejoyas.github.io/catalogo/p/OT-033.html) (OT-033): $7.990, 4,5 cm de alto
-- [Topos Botón Celeste](https://karivejoyas.github.io/catalogo/p/OT-034.html) (OT-034): $5.990, Aprox. 1.2cm
+- [Aros Media Flor Morada](https://karivejoyas.github.io/catalogo/p/KV-015.html) (KV-015): $8.990, Aprox. 5cm de diámetro
+- [Aros Media Flor Petróleo](https://karivejoyas.github.io/catalogo/p/KV-016.html) (KV-016): $8.990, Aprox. 5cm de diámetro
+- [Aros Media Flor Naranja](https://karivejoyas.github.io/catalogo/p/KV-017.html) (KV-017): $8.990, Aprox. 5cm de diámetro
+- [Aros Media Flor Negra](https://karivejoyas.github.io/catalogo/p/KV-018.html) (KV-018): $8.990, Aprox. 5cm de diámetro
+- [Aros Media Flor Cobre](https://karivejoyas.github.io/catalogo/p/KV-019.html) (KV-019): $8.990, Aprox. 5cm de diámetro
+- [Aros Media Flor Blanco Perla](https://karivejoyas.github.io/catalogo/p/KV-020.html) (KV-020): $8.990, Aprox. 5cm de diámetro
+- [Argollas Flores Plateadas](https://karivejoyas.github.io/catalogo/p/KV-021.html) (KV-021): $6.990, Aprox. 3.5cm de diámetro
+- [Aros Flores Doradas](https://karivejoyas.github.io/catalogo/p/KV-022.html) (KV-022): $8.990, Aprox. 3.5cm de diámetro
+- [Aros Flores Plateadas](https://karivejoyas.github.io/catalogo/p/KV-023.html) (KV-023): $8.990, Aprox. 3.5cm de diámetro
+- [Argollas Flores Doradas](https://karivejoyas.github.io/catalogo/p/KV-024.html) (KV-024): $8.990, Aprox. 3.5cm de diámetro
+- [Aros Margarita Blancas](https://karivejoyas.github.io/catalogo/p/KV-025.html) (KV-025): $4.990, Aprox. 2.5cm de diámetro
+- [Aros Margarita Blanco Perla](https://karivejoyas.github.io/catalogo/p/KV-086.html) (KV-086): $4.990, Aprox. 2.5cm de diámetro
+- [Aros Media Margarita Blanco Perla](https://karivejoyas.github.io/catalogo/p/KV-026.html) (KV-026): $5.990, Aprox. 4cm de largo
+- [Aros Margarita Pequeñas Blanco Perla](https://karivejoyas.github.io/catalogo/p/KV-027.html) (KV-027): $2.990, Aprox. 1.5cm de diámetro
+- [Aros Margaritas Pequeñas Rojas](https://karivejoyas.github.io/catalogo/p/KV-028.html) (KV-028): $2.990, Aprox. 1.5cm de diámetro
+- [Aros Margaritas Pequeñas Blancas](https://karivejoyas.github.io/catalogo/p/KV-029.html) (KV-029): $2.990, Aprox. 1.5cm de largo
+- [Aros Flor Argolla Celeste Brillos](https://karivejoyas.github.io/catalogo/p/KV-057.html) (KV-057): $6.990, Aprox. 3.5 cm
+- [Aros Flor Argolla Cobre](https://karivejoyas.github.io/catalogo/p/KV-058.html) (KV-058): $8.990, Aprox. 3.5 cm
+- [Aros Flor Argolla Mostaza Brillos](https://karivejoyas.github.io/catalogo/p/KV-060.html) (KV-060): $8.990, Aprox. 3.5 cm
+- [Aros Flor Margarita](https://karivejoyas.github.io/catalogo/p/KV-087.html) (KV-087): $6.990, Aprox. 5 cm de alto(con argolla) y 3 de ancho
+- [Aros Flor Rosa](https://karivejoyas.github.io/catalogo/p/KV-088.html) (KV-088): $5.990, Aprox. 5 cm de alto(con argolla) y 3 de ancho
+- [Aros Flor Rosado](https://karivejoyas.github.io/catalogo/p/KV-089.html) (KV-089): $5.990, Aprox. 5 cm de alto(con argolla) y 3 de ancho
+- [Aros Argolla Flor Roja](https://karivejoyas.github.io/catalogo/p/KV-090.html) (KV-090): $5.990, Aprox. 5 cm de alto(con argolla) y 3 de ancho
+- [Aros Media-Flor Argolla Margarita](https://karivejoyas.github.io/catalogo/p/KV-091.html) (KV-091): $5.990, Aprox. 5 cm de alto(con argolla) y 2.5 de ancho
+- [Aros Flor Roja](https://karivejoyas.github.io/catalogo/p/KV-092.html) (KV-092): $5.990, Aprox. 4 cm de alto(con argolla) y 3 de ancho
+- [Aros Media Flor Roja](https://karivejoyas.github.io/catalogo/p/KV-130.html) (KV-130): $6.990, 4 cm de alto y 2.5 cm de ancho aprox.
+- [Aros Mini Girasol](https://karivejoyas.github.io/catalogo/p/KV-131.html) (KV-131): $4.990, 2 cm de diámetro aprox
+- [Aros Flor Grande Azul](https://karivejoyas.github.io/catalogo/p/KV-132.html) (KV-132): $7.990, 4.5 cm de diámetro aprox
+- [Aros Girasol Mediano](https://karivejoyas.github.io/catalogo/p/KV-133.html) (KV-133): $7.990, 3.5 cm de diámetro (Solo La Flor)
+- [Aros Girasol Grande](https://karivejoyas.github.io/catalogo/p/KV-134.html) (KV-134): $9.990, 5 cm de diámetro aprox (Solo la Flor)
+- [Aros Flor Verde Olivo](https://karivejoyas.github.io/catalogo/p/KV-151.html) (KV-151): $7.990, 3.5 cm de diámetro
+- [Argollas Flores Blancas Brillos](https://karivejoyas.github.io/catalogo/p/KV-152.html) (KV-152): $8.990, Aprox. 3.5cm de diámetro
+- [Aros Flor Negro con Puntos](https://karivejoyas.github.io/catalogo/p/KV-154.html) (KV-154): $6.990, 3.5 cm de diámetro aprox
+- [Aros Charm Flor Plateada](https://karivejoyas.github.io/catalogo/p/KV-011.html) (KV-011): $6.990, Aprox. 4cm de diámetro
+- [Aros Charm Corazón Celeste](https://karivejoyas.github.io/catalogo/p/KV-044.html) (KV-044): $6.990, Aprox. 2.5cm
+- [Aros Charm Flor Dorada](https://karivejoyas.github.io/catalogo/p/KV-012.html) (KV-012): $6.990, Aprox. 3cm de diámetro
+- [Aros Charm Flor Celeste](https://karivejoyas.github.io/catalogo/p/KV-043.html) (KV-043): $4.990, Aprox. 2cm
+- [Charm Flor Celeste Dorado](https://karivejoyas.github.io/catalogo/p/KV-013.html) (KV-013): $6.990, Aprox. 2cm
+- [Charms Flor Blanca Dorado](https://karivejoyas.github.io/catalogo/p/KV-014.html) (KV-014): $6.990, Argolla dorada · flor blanca
+- [Charms Flor Blanca Plateado](https://karivejoyas.github.io/catalogo/p/KV-085.html) (KV-085): $6.990, Argolla plateada · flor blanca
+- [Aros Charm Donut Dorado](https://karivejoyas.github.io/catalogo/p/KV-042.html) (KV-042): $5.990, Aprox. 2.5cm
+- [Aros Charms Donut Verde](https://karivejoyas.github.io/catalogo/p/KV-056.html) (KV-056): $6.990, Aprox. 2.5cm
+- [Aros Charms Corazón Mostaza](https://karivejoyas.github.io/catalogo/p/KV-061.html) (KV-061): $6.990, Aprox. 2.5cm
+- [Aros Charms Corazón Rosa](https://karivejoyas.github.io/catalogo/p/KV-062.html) (KV-062): $6.990, Aprox. 2.5cm
+- [Aros Charms Flor Cobre](https://karivejoyas.github.io/catalogo/p/KV-063.html) (KV-063): $6.990, Aprox. 2cm
+- [Aros Charms Flor Azul](https://karivejoyas.github.io/catalogo/p/KV-064.html) (KV-064): $6.990, Aprox. 2cm
+- [Aros Charms Animal Print](https://karivejoyas.github.io/catalogo/p/KV-077.html) (KV-077): $6.990, Aprox. 3cm
+- [Aros Charms Rosa Brillos](https://karivejoyas.github.io/catalogo/p/KV-094.html) (KV-094): $6.990, Aprox. 2cm
+- [Aros Charms Azul Rayas](https://karivejoyas.github.io/catalogo/p/KV-113.html) (KV-113): $6.990, Aprox. 4cm
+- [Argollas Cristal Amarillo](https://karivejoyas.github.io/catalogo/p/KV-001.html) (KV-001): $8.990, Aprox. 4cm de Ancho y 3cm de Largo
+- [Argollas Luna Azul](https://karivejoyas.github.io/catalogo/p/KV-082.html) (KV-082): $9.990, Aprox. 4cm de Ancho y 3.5cm de Largo
+- [Argollas Cristal Verde Olivo](https://karivejoyas.github.io/catalogo/p/KV-083.html) (KV-083): $5.990, Aprox. 3cm de Ancho y 3cm de Largo
+- [Argollas Cristal Rojo](https://karivejoyas.github.io/catalogo/p/KV-002.html) (KV-002): $7.990, Aprox. 4cm
+- [Argollas Cristal Rojo Intenso](https://karivejoyas.github.io/catalogo/p/KV-003.html) (KV-003): $5.990, Aprox. 3.5cm
+- [Argollas Luna Turquesa](https://karivejoyas.github.io/catalogo/p/KV-084.html) (KV-084): $9.990, Aprox. 4cm de Ancho y 3.5cm de Largo
+- [Argollas Luna Lila](https://karivejoyas.github.io/catalogo/p/KV-004.html) (KV-004): $9.990, Aprox. 4cm de Ancho y 3.5cm de Largo
+- [Argollas Luna Negra](https://karivejoyas.github.io/catalogo/p/KV-005.html) (KV-005): $9.990, Aprox. 4cm de Ancho y 3.5cm de Largo
+- [Argollas Cristal Multicolor](https://karivejoyas.github.io/catalogo/p/KV-006.html) (KV-006): $5.990, Aprox. 3.5cm
+- [Argollas Cristal Transparente](https://karivejoyas.github.io/catalogo/p/KV-007.html) (KV-007): $5.990, Aprox. 3.5cm
+- [Argollas Mostacillas](https://karivejoyas.github.io/catalogo/p/KV-008.html) (KV-008): $8.990, Aprox. 4cm
+- [Argollas Cristal Turquesa](https://karivejoyas.github.io/catalogo/p/KV-045.html) (KV-045): $5.990, Aprox. 3cm
+- [Argollas Abanico Negro](https://karivejoyas.github.io/catalogo/p/KV-009.html) (KV-009): $12.990, Aprox. 7cm
+- [Argolla Cristal Aurora Azul](https://karivejoyas.github.io/catalogo/p/KV-036.html) (KV-036): $7.990, Aprox. 3cm
+- [Argollas Mandala Dorado](https://karivejoyas.github.io/catalogo/p/KV-010.html) (KV-010): $10.990, Tejido a mano · dorado
+- [Argolla Cristal Aurora Blanco](https://karivejoyas.github.io/catalogo/p/KV-037.html) (KV-037): $7.990, Aprox. 3cm
+- [Argolla Cristal Aurora Rosa](https://karivejoyas.github.io/catalogo/p/KV-038.html) (KV-038): $7.990, Aprox. 3cm
+- [Argollas Cristal Rosa](https://karivejoyas.github.io/catalogo/p/KV-046.html) (KV-046): $5.990, Aprox. 3cm
+- [Argollas Mandala Estrella](https://karivejoyas.github.io/catalogo/p/KV-047.html) (KV-047): $10.990, Aprox. 4cm de alto y de ancho 3cm
+- [Argollas Cristal Verde](https://karivejoyas.github.io/catalogo/p/KV-049.html) (KV-049): $4.990, Aprox. 2.5cm
+- [Argollas Cristal Naranja](https://karivejoyas.github.io/catalogo/p/KV-050.html) (KV-050): $5.990, Aprox. 3cm
+- [Argollas Cristal Negro](https://karivejoyas.github.io/catalogo/p/KV-051.html) (KV-051): $4.990, Aprox. 2.5cm
+- [Argollas Cristal Celeste](https://karivejoyas.github.io/catalogo/p/KV-052.html) (KV-052): $4.990, Aprox. 2.5cm
+- [Argollas Cristal Jade Verde](https://karivejoyas.github.io/catalogo/p/KV-053.html) (KV-053): $5.990, Aprox. 3cm
+- [Argollas Cristal Lila](https://karivejoyas.github.io/catalogo/p/KV-054.html) (KV-054): $5.990, Aprox. 3cm
+- [Argollas Cristal Gris Humo](https://karivejoyas.github.io/catalogo/p/KV-055.html) (KV-055): $4.990, Aprox. 2.5cm
+- [Argollas de Cristal Azul](https://karivejoyas.github.io/catalogo/p/KV-143.html) (KV-143): $10.990, 4 cm de alto y 3 cm de ancho aprox
+- [Argollas de Mandala Estrella](https://karivejoyas.github.io/catalogo/p/KV-144.html) (KV-144): $10.990, 4 cm de alto y 3 cm de ancho
+- [Aros Corazón Verde Lima](https://karivejoyas.github.io/catalogo/p/KV-065.html) (KV-065): $2.990, Aprox. 2cm
+- [Aros Corazón Animal Print](https://karivejoyas.github.io/catalogo/p/KV-066.html) (KV-066): $6.990, Aprox. 4cm
+- [Aros Corazón Animal Print](https://karivejoyas.github.io/catalogo/p/KV-067.html) (KV-067): $2.990, Aprox. 2cm
+- [Aros Corazón Celeste Glitter](https://karivejoyas.github.io/catalogo/p/KV-068.html) (KV-068): $2.990, Aprox. 2cm
+- [Aros Corazón Blanco Perla](https://karivejoyas.github.io/catalogo/p/KV-069.html) (KV-069): $2.990, Aprox. 2cm
+- [Aros Corazón Negro](https://karivejoyas.github.io/catalogo/p/KV-070.html) (KV-070): $2.990, Aprox. 2cm
+- [Aros Corazón Mármol Azul](https://karivejoyas.github.io/catalogo/p/KV-071.html) (KV-071): $5.990, Aprox. 3 cm
+- [Aros Corazón Celeste Glitter](https://karivejoyas.github.io/catalogo/p/KV-072.html) (KV-072): $5.990, Aprox. 3 cm
+- [Aros Corazón Animal Print](https://karivejoyas.github.io/catalogo/p/KV-073.html) (KV-073): $5.990, Aprox. 3 cm
+- [Aros Corazón Blanco Perla](https://karivejoyas.github.io/catalogo/p/KV-074.html) (KV-074): $5.990, Aprox. 3 cm
+- [Aros Corazón Verde Lima](https://karivejoyas.github.io/catalogo/p/KV-075.html) (KV-075): $5.990, Aprox. 3 cm
+- [Aros Corazón Negro](https://karivejoyas.github.io/catalogo/p/KV-076.html) (KV-076): $5.990, Aprox. 3 cm
+- [Aros Tres Corazones Rosa Brillante](https://karivejoyas.github.io/catalogo/p/KV-095.html) (KV-095): $7.990, Aprox. 5cm
+- [Aros Corazones Rosa Brillante](https://karivejoyas.github.io/catalogo/p/KV-096.html) (KV-096): $5.990, Aprox. 5cm(Con Argolla)
+- [Aros Flor Corazón Puntos](https://karivejoyas.github.io/catalogo/p/KV-129.html) (KV-129): $6.990, 4 cm de alto y 2 cm de ancho aprox
+- [Aros Rosa Corazón](https://karivejoyas.github.io/catalogo/p/KV-135.html) (KV-135): $6.990, 4 cm de alto y 2 cm de ancho aprox
+- [Aros Flor Corazón Rosa Rayas](https://karivejoyas.github.io/catalogo/p/KV-136.html) (KV-136): $6.990, 4 cm de alto y 2 cm de ancho aprox
+- [Aros Flor Corazón Lila](https://karivejoyas.github.io/catalogo/p/KV-137.html) (KV-137): $6.990, 4 cm de alto y 2 cm de ancho aprox
+- [Aros Flor Corazón Margarita](https://karivejoyas.github.io/catalogo/p/KV-138.html) (KV-138): $3.990, 3.5 cm de alto y 2cm de ancho aprox
+- [Aros Corazón Negro Animal Print](https://karivejoyas.github.io/catalogo/p/KV-139.html) (KV-139): $5.990, 3 cm de alto y 2.5 de ancho aprox
+- [Aros Corazón Beige Animal Print](https://karivejoyas.github.io/catalogo/p/KV-140.html) (KV-140): $2.990, 2cm aprox
+- [Aros Corazón Negro Puntos](https://karivejoyas.github.io/catalogo/p/KV-141.html) (KV-141): $5.990, Aprox. 3 cm
+- [Aros Corazón Blanco Puntos](https://karivejoyas.github.io/catalogo/p/KV-145.html) (KV-145): $6.990, 3 cm de alto aprox
+- [Aros Corazón Beige Animal Print](https://karivejoyas.github.io/catalogo/p/KV-146.html) (KV-146): $5.990, 3 cm de alto aprox
+- [Aros Mini Corazón Rojo](https://karivejoyas.github.io/catalogo/p/KV-147.html) (KV-147): $2.990, 2 cm de alto aprox
+- [Aros Rosa Corazón Lila](https://karivejoyas.github.io/catalogo/p/KV-148.html) (KV-148): $6.990, 4 cm de alto y 2 cm de ancho aprox
+- [Aros Rosa Corazón Blanco Perla](https://karivejoyas.github.io/catalogo/p/KV-149.html) (KV-149): $6.990, 4 cm de alto y 2 cm de ancho aprox
+- [Aros Rosa Corazón Rojo](https://karivejoyas.github.io/catalogo/p/KV-150.html) (KV-150): $6.990, 4 cm de alto y 2 cm de ancho aprox
+- [Aros Flor Corazón Lila Rayas](https://karivejoyas.github.io/catalogo/p/KV-153.html) (KV-153): $6.990, Medida: 4 cm de alto y 2 cm de ancho aprox
+- [Aros Corazón Rojo](https://karivejoyas.github.io/catalogo/p/KV-155.html) (KV-155): $5.990, 5 cm aprox con Argolla
+- [Topos Corazón Celeste](https://karivejoyas.github.io/catalogo/p/KV-035.html) (KV-035): $5.990, Aprox. 2cm
+- [Aros Concha Arena Plateado](https://karivejoyas.github.io/catalogo/p/KV-099.html) (KV-099): $6.990, Aprox. 3.5cm(Con Argolla)
+- [Aros Concha Blanca Dorado](https://karivejoyas.github.io/catalogo/p/KV-100.html) (KV-100): $6.990, Aprox. 3.5cm(Con Argolla)
+- [Aros Estrella de Mar Arena Plateado](https://karivejoyas.github.io/catalogo/p/KV-101.html) (KV-101): $6.990, Aprox. 3.5cm(Con Argolla)
+- [Aros Conchita Blanca Plateado](https://karivejoyas.github.io/catalogo/p/KV-102.html) (KV-102): $6.990, Aprox. 3.5cm(Con Argolla)
+- [Aros Conchita Blanca Dorado](https://karivejoyas.github.io/catalogo/p/KV-104.html) (KV-104): $6.990, Aprox. 3.5cm(Con Argolla)
+- [Aros Conchita Arena Dorado](https://karivejoyas.github.io/catalogo/p/KV-103.html) (KV-103): $6.990, Aprox. 3.5cm(Con Argolla)
+- [Aros Concha Blanca Plateado](https://karivejoyas.github.io/catalogo/p/KV-105.html) (KV-105): $6.990, Aprox. 3.5cm(Con Argolla)
+- [Aros Conchita Blanca Dorado](https://karivejoyas.github.io/catalogo/p/KV-106.html) (KV-106): $6.990, Aprox. 3.5cm(Con Argolla)
+- [Aros Concha Arena Dorado](https://karivejoyas.github.io/catalogo/p/KV-107.html) (KV-107): $6.990, Aprox. 3.5cm(Con Argolla)
+- [Aros Conchita Arena Plateado](https://karivejoyas.github.io/catalogo/p/KV-108.html) (KV-108): $6.990, Aprox. 3.5cm(Con Argolla)
+- [Aros Estrella de Mar Arena Dorado](https://karivejoyas.github.io/catalogo/p/KV-109.html) (KV-109): $6.990, Aprox. 3.5cm(Con Argolla)
+- [Aros Conchita Arena Dorado](https://karivejoyas.github.io/catalogo/p/KV-110.html) (KV-110): $6.990, Aprox. 3.5cm(Con Argolla)
+- [Aros Conchitas Mármol Azul](https://karivejoyas.github.io/catalogo/p/KV-081.html) (KV-081): $6.990, Aprox. 3.5cm
+- [Aros Corazón Rojo](https://karivejoyas.github.io/catalogo/p/KV-116.html) (KV-116): $5.990, Aprox. 5cm
+- [Aros Charm Flor Patria Dorado](https://karivejoyas.github.io/catalogo/p/KV-117.html) (KV-117): $6.000, Aprox. 2.5cm
+- [Aros Charm Flor Patria Plateado](https://karivejoyas.github.io/catalogo/p/KV-120.html) (KV-120): $6.000, Aprox. 2.5cm
+- [Aros Flores Tricolor](https://karivejoyas.github.io/catalogo/p/KV-118.html) (KV-118): $6.000, Aprox. 4.5cm
+- [Aros Corazones Tricolor Plateado](https://karivejoyas.github.io/catalogo/p/KV-119.html) (KV-119): $6.000, Aprox. 4.5cm
+- [Aros Corazón Tricolor Pequeño](https://karivejoyas.github.io/catalogo/p/KV-121.html) (KV-121): $3.000, Aprox. 2cm
+- [Aros Flores Tricolor](https://karivejoyas.github.io/catalogo/p/KV-122.html) (KV-122): $6.000, Aprox. 4.5cm
+- [Aros Corazón Tricolor Grande](https://karivejoyas.github.io/catalogo/p/KV-123.html) (KV-123): $5.000, Aprox. 5cm
+- [Aros Círculos Tricolor](https://karivejoyas.github.io/catalogo/p/KV-124.html) (KV-124): $4.000, Aprox. 4.5cm
+- [Aros Remolino](https://karivejoyas.github.io/catalogo/p/KV-125.html) (KV-125): $8.000, Aprox. 4cm
+- [Aros Estrellas Tricolor](https://karivejoyas.github.io/catalogo/p/KV-126.html) (KV-126): $5.000, Aprox. 4cm
+- [Aros Corazón Tricolor Dorado](https://karivejoyas.github.io/catalogo/p/KV-127.html) (KV-127): $6.000, Aprox. 4.5cm
+- [Aros Corazón Pequeño](https://karivejoyas.github.io/catalogo/p/KV-128.html) (KV-128): $3.000, Aprox. 2cm
+- [Aros Fiestas Patrias Mostacillas](https://karivejoyas.github.io/catalogo/p/KV-111.html) (KV-111): $8.000, Aprox. 5cm
+- [Aros Fiestas Patrias Cristales](https://karivejoyas.github.io/catalogo/p/KV-112.html) (KV-112): $6.000, Aprox. 3cm
+- [Aros Galleta de Jengibre](https://karivejoyas.github.io/catalogo/p/KV-176.html) (KV-176): $6.990, 4 cm de alto aprox
+- [Aros Galleta de Jengibre Cinta Rosa](https://karivejoyas.github.io/catalogo/p/KV-177.html) (KV-177): $6.990, 4 cm de alto aprox
+- [Aros Muñeco de Nieve](https://karivejoyas.github.io/catalogo/p/KV-178.html) (KV-178): $7.990, 5 cm de alto aprox
+- [Aros Reno](https://karivejoyas.github.io/catalogo/p/KV-179.html) (KV-179): $5.990, 4 cm de alto aprox
+- [Aros Reno Corbatita](https://karivejoyas.github.io/catalogo/p/KV-180.html) (KV-180): $6.990, 4.5 cm de alto aprox
+- [Aros Reno Flor Roja](https://karivejoyas.github.io/catalogo/p/KV-181.html) (KV-181): $6.990, 4 cm de alto aprox
+- [Aros Árbol de Navidad](https://karivejoyas.github.io/catalogo/p/KV-182.html) (KV-182): $4.990, 3.5 cm de alto aprox
+- [Aros Árbol de Navidad Estrella](https://karivejoyas.github.io/catalogo/p/KV-183.html) (KV-183): $4.990, 4 cm de alto aprox
+- [Aros Árbol de Navidad Nieve](https://karivejoyas.github.io/catalogo/p/KV-184.html) (KV-184): $4.990, 3.5 cm de alto aprox
+- [Aros Árbol de Navidad Nieve Argolla](https://karivejoyas.github.io/catalogo/p/KV-185.html) (KV-185): $5.990, 3.5 cm de alto aprox
+- [Aros Corona Navideña](https://karivejoyas.github.io/catalogo/p/KV-186.html) (KV-186): $5.990, 3.5 cm de alto aprox
+- [Aros Campana Copo de Nieve](https://karivejoyas.github.io/catalogo/p/KV-187.html) (KV-187): $5.990, 3.5 cm de alto aprox
+- [Aros Círculo Copo de Nieve](https://karivejoyas.github.io/catalogo/p/KV-188.html) (KV-188): $3.990, 3 cm de alto aprox
+- [Aros Botón Copo de Nieve](https://karivejoyas.github.io/catalogo/p/KV-189.html) (KV-189): $3.990, 2 cm de alto aprox
+- [Donuts Celeste](https://karivejoyas.github.io/catalogo/p/KV-030.html) (KV-030): $4.990, Aprox. 2.5cm
+- [Charms Donut Marino](https://karivejoyas.github.io/catalogo/p/KV-031.html) (KV-031): $4.990, Aprox. 2.5cm
+- [Donuts Rosa](https://karivejoyas.github.io/catalogo/p/KV-032.html) (KV-032): $4.990, Aprox. 2.5cm
+- [Aros Corazón Rombo Mármol Azul](https://karivejoyas.github.io/catalogo/p/KV-078.html) (KV-078): $6.990, Aprox. 5cm
+- [Aros Corazón Mármol Azul](https://karivejoyas.github.io/catalogo/p/KV-079.html) (KV-079): $6.990, Aprox. 4.5cm
+- [Aros Gota Mármol Azul](https://karivejoyas.github.io/catalogo/p/KV-080.html) (KV-080): $6.990, Aprox. 4.5cm
+- [Aros Corazón Hojitas Brillos](https://karivejoyas.github.io/catalogo/p/KV-093.html) (KV-093): $6.990, Aprox. 6cm
+- [Aros Figuras Brillos](https://karivejoyas.github.io/catalogo/p/KV-097.html) (KV-097): $8.990, Aprox. 6cm
+- [Aros Hojitas Brillos](https://karivejoyas.github.io/catalogo/p/KV-098.html) (KV-098): $8.990, Aprox. 6cm
+- [Aros Azul Rayas](https://karivejoyas.github.io/catalogo/p/KV-114.html) (KV-114): $6.990, Aprox. 4cm
+- [Aros Verde Lima Rayas](https://karivejoyas.github.io/catalogo/p/KV-115.html) (KV-115): $6.990, Aprox. 5cm
+- [Aros Aros Hojitas Beige Animal Print](https://karivejoyas.github.io/catalogo/p/KV-142.html) (KV-142): $8.990, Aprox. 6cm
+- [Aros Serpiente Negra con Dorado](https://karivejoyas.github.io/catalogo/p/KV-156.html) (KV-156): $6.990, 5.5 cm de alto aprox
+- [Aros Serpiente Gris Humo Dorado](https://karivejoyas.github.io/catalogo/p/KV-157.html) (KV-157): $6.990, 5.5 cm de alto aprox
+- [Aros Serpiente Flores Rojas](https://karivejoyas.github.io/catalogo/p/KV-158.html) (KV-158): $6.990, 5,5 cm de alto aprox
+- [Aros Gato Negro Collar de Flor](https://karivejoyas.github.io/catalogo/p/KV-159.html) (KV-159): $7.990, 4 cm de alto aprox
+- [Aros Gato Negro Flor Roja](https://karivejoyas.github.io/catalogo/p/KV-160.html) (KV-160): $7.990, 4 cm de alto aprox
+- [Aros Gato Negro Brillante](https://karivejoyas.github.io/catalogo/p/KV-161.html) (KV-161): $7.990, 4 cm de alto aprox
+- [Aros Gato Negro Texturizado Dorado](https://karivejoyas.github.io/catalogo/p/KV-162.html) (KV-162): $7.990, 4 cm de alto aprox
+- [Aros Gatito Texturizado Negro](https://karivejoyas.github.io/catalogo/p/KV-163.html) (KV-163): $6.990, 4 cm de alto aprox
+- [Aros Cinta Negra](https://karivejoyas.github.io/catalogo/p/KV-164.html) (KV-164): $4.990, 3 cm de alto aprox
+- [Aros Cinta Negra Lunares Dorado](https://karivejoyas.github.io/catalogo/p/KV-165.html) (KV-165): $4.990, 3 cm de alto aprox
+- [Aros Cinta Negra Lunares](https://karivejoyas.github.io/catalogo/p/KV-166.html) (KV-166): $4.990, 3 cm de alto aprox
+- [Aros Cinta Blanca Lunares Dorado](https://karivejoyas.github.io/catalogo/p/KV-167.html) (KV-167): $4.990, 2,5 cm de alto aprox
+- [Aros Cinta Blanca Lunares Plateado](https://karivejoyas.github.io/catalogo/p/KV-168.html) (KV-168): $4.990, 2,5 cm de alto aprox
+- [Aros Cinta Roja](https://karivejoyas.github.io/catalogo/p/KV-169.html) (KV-169): $4.990, 3 cm de alto aprox
+- [Aros Corazón Lunares Margarita](https://karivejoyas.github.io/catalogo/p/KV-170.html) (KV-170): $6.990, 4 cm de alto aprox
+- [Aros Corazón Doble Negro](https://karivejoyas.github.io/catalogo/p/KV-171.html) (KV-171): $6.990, 4 cm de alto aprox
+- [Aros Gota Lunares](https://karivejoyas.github.io/catalogo/p/KV-172.html) (KV-172): $5.990, 4 cm de alto aprox
+- [Aros Rectángulo Negro Lunares](https://karivejoyas.github.io/catalogo/p/KV-173.html) (KV-173): $4.990, 4.5 cm de alto aprox
+- [Aros Arco Flor Lunares](https://karivejoyas.github.io/catalogo/p/KV-174.html) (KV-174): $6.990, 4 cm de alto aprox
+- [Aros Margaritas Doble](https://karivejoyas.github.io/catalogo/p/KV-175.html) (KV-175): $7.990, 4,5 cm de alto
+- [Topos Botón Celeste](https://karivejoyas.github.io/catalogo/p/KV-033.html) (KV-033): $5.990, Aprox. 1.2cm
